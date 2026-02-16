@@ -1,0 +1,42 @@
+:root{
+  --app-bg:#f6f7fb;
+  --app-primary:#0d6efd;
+  --app-success:#198754;
+  --app-danger:#dc3545;
+  --app-muted:#6c757d;
+}
+
+html,body{ background: var(--app-bg); }
+
+.app-header{
+  background: linear-gradient(180deg, #fff, #fafbff);
+  border-bottom: 1px solid #eef0f4;
+}
+
+.app-card{ border: 1px solid #e9edf3; border-radius: .75rem; }
+.app-card .card-header{ background: #fff; border-bottom: 1px solid #eef0f4; }
+
+.table thead th{ color:#415169; font-weight:600; }
+.table tbody td{ vertical-align: middle; }
+
+.badge-status{ font-size:.75rem; }
+.badge-status.S{ background: rgba(25,135,84,.1); color: var(--app-success); }
+.badge-status.N{ background: rgba(220,53,69,.1); color: var(--app-danger); }
+
+.avatar{
+  width: 34px; height: 34px; border-radius: 50%; display:inline-flex; align-items:center; justify-content:center;
+  background: #e9eef7; color:#2d4379; font-weight:700; font-size:.9rem; margin-right:.5rem;
+}
+
+.empty-state{ padding:3rem 1rem; color:#5b6b82; }
+.empty-state .icon{ font-size:2rem; opacity:.5; }
+
+.btn-icon{ display:inline-flex; align-items:center; gap:.35rem; }
+.btn-icon svg{ width:16px; height:16px; }
+
+.loading-overlay{
+  position:absolute; inset:0; background: rgba(255,255,255,.6); display:flex; align-items:center; justify-content:center; z-index: 20; backdrop-filter: blur(2px);
+}
+.loading-overlay .spinner-border{ width:2.5rem; height:2.5rem; color: var(--app-primary); }
+
+.toast .toast-body{ font-weight:500; }
